@@ -378,3 +378,5 @@ Worth to check:
 - https://github.com/sovereign/sovereign
 
 Cover mashup based on [KADA★BURA](https://www.kadaburadraws.com/pixel-art#/text-rpg/) art.
+
+- [Cloud Data Status MCP](https://www.mcpstamp.com/free-servers/cloud-data-status-mcp/) - Free MCP server for checking live uptime and incident feeds across cloud and managed database providers without API keys.
