@@ -1840,6 +1840,18 @@
                     "error": null
                 }
             ]
+        },
+        {
+            "name": "Shopify",
+            "icon": "🛒",
+            "projects": [
+                {
+                    "name": "Shopevy",
+                    "description": "E-commerce platform: pick a store template and change it with AI, then manage products, orders and payments from one dashboard.",
+                    "github": "https://github.com/shopevy/platform",
+                    "site": "https://www.shopevy.com"
+                }
+            ]
         }
     ]
 }
