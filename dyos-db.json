@@ -9,10 +9,10 @@
                     "description": "Full-featured open source VPN solution.",
                     "github": "https://github.com/OpenVPN/openvpn",
                     "site": "http://community.openvpn.net",
-                    "stars": 15047,
-                    "pushed_at": "2026-12-29T12:15:29Z",
+                    "stars": 15053,
+                    "pushed_at": "2026-12-30T08:32:43Z",
                     "archived": false,
-                    "etag": "b91cb11ba2e33e82393de07428d404ca1b03a9fc344b288cf9f9f47601945466",
+                    "etag": "687797c22e6059b0cecdde4ee018a9cd9ee58f7ef0971372175ae5e9ec77e0ac",
                     "error": null
                 },
                 {
@@ -20,10 +20,10 @@
                     "description": "Stateless OpenVPN dockerized server which doesn't require persistent storage.",
                     "github": "https://github.com/alekslitvinenk/docker-openvpn",
                     "site": "https://dockovpn.io",
-                    "stars": 1429,
+                    "stars": 1430,
                     "pushed_at": "2024-06-30T10:38:41Z",
                     "archived": false,
-                    "etag": "3ecf261efc3d696adb3da6f5aa5fdbfaee02e55f7fda179e87d1611eb4df2cb7",
+                    "etag": "bcb99c18aebe6f6baed699c0141aea0a04306ad489681d71c1150df6ad55be23",
                     "error": null
                 },
                 {
@@ -40,10 +40,10 @@
                     "description": "Set of Ansible scripts that simplify the setup of a personal Wireguard and IPsec VPN.",
                     "github": "https://github.com/trailofbits/algo",
                     "site": "https://blog.trailofbits.com/2016/12/12/meet-algo-the-vpn-that-works/",
-                    "stars": 30592,
-                    "pushed_at": "2026-12-27T08:10:12Z",
+                    "stars": 30588,
+                    "pushed_at": "2026-12-30T08:43:28Z",
                     "archived": false,
-                    "etag": "0b1abda6fe2ec99be819101e75b161a178d3802e10d3e1cf03d467298542aac1",
+                    "etag": "c610bdf70ff5fc236b09a86832e7c27e63fb7861bbde3a5aa94fa78bfec114ca",
                     "error": null
                 }
             ]
@@ -57,10 +57,10 @@
                     "description": "Web based audio/video streaming application and file manager.",
                     "github": "https://github.com/ampache/ampache",
                     "site": "http://ampache.org",
-                    "stars": 3854,
+                    "stars": 3855,
                     "pushed_at": "2026-12-24T02:24:48Z",
                     "archived": false,
-                    "etag": "1538314c2aa81952236a2c803a2dfa2a9f94beace90dc09c1286459cdf329be8",
+                    "etag": "cf4fed19f99f32e99410867f582ccc87cf7cf8a0d1be22210dbfa9f12ee2011f",
                     "error": null
                 },
                 {
@@ -78,9 +78,9 @@
                     "github": "https://github.com/mopidy/mopidy",
                     "site": "https://mopidy.com",
                     "stars": 8620,
-                    "pushed_at": "2026-12-28T17:32:17Z",
+                    "pushed_at": "2026-12-29T23:41:28Z",
                     "archived": false,
-                    "etag": "83af56f20b217d126ce2b6adeca4465e610ff5a25b6d68a8c62e0991c0a26480",
+                    "etag": "69a6cf195d2164466cf8a7b8c601542291f84f5fd5dbaaadf7c033971fcb034f",
                     "error": null
                 },
                 {
@@ -88,10 +88,10 @@
                     "description": "Simple web-based personal audio streaming service.",
                     "github": "https://github.com/phanan/koel",
                     "site": "https://koel.dev",
-                    "stars": 17400,
-                    "pushed_at": "2026-12-28T23:51:13Z",
+                    "stars": 17402,
+                    "pushed_at": "2026-12-30T13:22:14Z",
                     "archived": false,
-                    "etag": "0a1e5bc3feaa76d034b8c88a8e29eb8aa5b05dfb634a4549c5bbfdc0926f2f38",
+                    "etag": "1efe9c7881360c9fc7d4cada4169bd28be8d0176068c68683625178eb66d3e92",
                     "error": null
                 },
                 {
@@ -108,10 +108,10 @@
                     "description": "Web radio management suite, with a modern web app.",
                     "github": "https://github.com/AzuraCast/AzuraCast",
                     "site": "https://www.azuracast.com/",
-                    "stars": 4160,
-                    "pushed_at": "2026-12-29T07:43:44Z",
+                    "stars": 4161,
+                    "pushed_at": "2026-12-29T21:50:00Z",
                     "archived": false,
-                    "etag": "64d086ad26b8d3ff6099e1cabdd8d40da79a36b5b9aca6bb1aece77b104e15f2",
+                    "etag": "7227b056b0230bfb745fa2363798f5c6c1f7d819faa725ff9171b486f72986dd",
                     "error": null
                 },
                 {
@@ -119,10 +119,10 @@
                     "description": "Music streaming server with web UI and iOS/Android apps.",
                     "github": "https://github.com/blackcandy-org/blackcandy",
                     "site": "https://github.com/blackcandy-org/blackcandy",
-                    "stars": 4464,
+                    "stars": 4463,
                     "pushed_at": "2026-11-19T06:04:30Z",
                     "archived": false,
-                    "etag": "9003a7718675cc9c0c23a46f6d74ca2609a8a1d0a85248daf0687774626be9a6",
+                    "etag": "3e61d437321135c964ecf2c7db3f989f64b702d55876ceb14dd637a576ff3431",
                     "error": null
                 },
                 {
@@ -130,10 +130,10 @@
                     "description": "Audiobook and podcast server.",
                     "github": "https://github.com/advplyr/audiobookshelf",
                     "site": "https://audiobookshelf.org",
-                    "stars": 15509,
-                    "pushed_at": "2026-12-28T22:34:10Z",
+                    "stars": 15519,
+                    "pushed_at": "2026-12-30T13:56:08Z",
                     "archived": false,
-                    "etag": "dfdb23fdb9e7a17838ada4dc00aa9353de6f5888d179c58bf4b4aabca4385743",
+                    "etag": "2c0cf5ebd358bb584444dd20d50dbe3811815dc446d63dc732b439440ae53270",
                     "error": null
                 }
             ]
@@ -147,10 +147,10 @@
                     "description": "High performance photo and video solution with familiar UI.",
                     "github": "https://github.com/immich-app/immich",
                     "site": "https://immich.app",
-                    "stars": 124720,
-                    "pushed_at": "2026-12-29T13:56:04Z",
+                    "stars": 124825,
+                    "pushed_at": "2026-12-30T09:33:53Z",
                     "archived": false,
-                    "etag": "5dd172db8f493fc705310db12d2d6312a6cbfae733b3bd973d115eecd0c6e6cc",
+                    "etag": "40cad31db99f3378cd9cfc1f0c54bf368e8fcdb6d37b89a451987fdaf5a2d6ea",
                     "error": null
                 },
                 {
@@ -158,10 +158,10 @@
                     "description": "Powerful and fast image hosting script that allows you to create your very own image hosting website in just minutes.",
                     "github": "https://github.com/chevereto/chevereto",
                     "site": "https://chevereto.com",
-                    "stars": 1043,
+                    "stars": 1042,
                     "pushed_at": "2026-12-29T12:21:29Z",
                     "archived": false,
-                    "etag": "ebf7e212f4740807687ecbbab90a731012d202fa0bedd24f4bd4041354cfc341",
+                    "etag": "b19f398e9116ad1201da25e2bbaba89aa59e5d575a5d776db80d43fe6c5ea2a1",
                     "error": null
                 },
                 {
@@ -170,9 +170,9 @@
                     "github": "https://github.com/photoprism/photoprism",
                     "site": "https://www.photoprism.app",
                     "stars": 40597,
-                    "pushed_at": "2026-12-29T11:15:06Z",
+                    "pushed_at": "2026-12-29T20:19:05Z",
                     "archived": false,
-                    "etag": "6a399cecdc2a0a07a09247e38d97377af64c14e37fac53a2bee3b0b8c955d0b2",
+                    "etag": "1f320aaa31ffeae5fd88b9dc86b694d82860e7eadbb9c1e65542de4a4a311e26",
                     "error": null
                 },
                 {
@@ -180,10 +180,10 @@
                     "description": "Upload, manage and share photos like from a native application.",
                     "github": "https://github.com/electerious/Lychee",
                     "site": "https://lychee.electerious.com",
-                    "stars": 6354,
+                    "stars": 6353,
                     "pushed_at": "2022-01-08T15:56:54Z",
                     "archived": false,
-                    "etag": "88c8770af3f8f321383bcc9d5f434c2023f11464b2f4ddad456915478a7a379d",
+                    "etag": "a38cdb8e3d35f15578847d6a838dc7a96b2e751293d40eabf35e3488c4fdb8af",
                     "error": null
                 },
                 {
@@ -191,10 +191,10 @@
                     "description": "PHP image gallery.",
                     "github": "https://github.com/Piwigo/Piwigo",
                     "site": "https://piwigo.org",
-                    "stars": 3902,
-                    "pushed_at": "2026-12-28T20:30:17Z",
+                    "stars": 3901,
+                    "pushed_at": "2026-12-30T13:31:23Z",
                     "archived": false,
-                    "etag": "94fc7eaff37ab4a5f15fb430afcf41978c3bbc2af58491432c8c55d6db89367c",
+                    "etag": "82a21e8dc102142ea03a3dd30758df2a90c5e31f7768a031170aec108bc65e3b",
                     "error": null
                 },
                 {
@@ -202,10 +202,10 @@
                     "description": "Your own Pinterest with boards and tags.",
                     "github": "https://github.com/pinry/pinry",
                     "site": "https://pinry.github.io/pinry/",
-                    "stars": 3447,
+                    "stars": 3446,
                     "pushed_at": "2026-12-23T13:29:25Z",
                     "archived": false,
-                    "etag": "fca9400654bc1819d78db9e1de271fb0ab7c981c96f12b1ea3b0cfa995399337",
+                    "etag": "c862aa99ed27568b6d7f8f3c8cdb8ea933ebfd008696e1eb4055281f87f1f5a2",
                     "error": null
                 }
             ]
@@ -219,10 +219,10 @@
                     "description": "E-book manager packed with all you need features including server, viewer, editor and more.",
                     "github": "https://github.com/kovidgoyal/calibre",
                     "site": "https://calibre-ebook.com",
-                    "stars": 26904,
-                    "pushed_at": "2026-12-29T14:18:06Z",
+                    "stars": 26913,
+                    "pushed_at": "2026-12-30T10:33:22Z",
                     "archived": false,
-                    "etag": "f774aae051a1350b96ade359b7c24e3e23f7f73d8209e9b004ae58631b085bb4",
+                    "etag": "b9e7f0834baa33050fb9d00b4075da2ac377f06a2d4d9931e0f8d639e0ec656e",
                     "error": null
                 },
                 {
@@ -241,10 +241,10 @@
                     "description": "Web UI for Calibre database.",
                     "github": "https://github.com/janeczku/calibre-web",
                     "site": "https://github.com/janeczku/calibre-web",
-                    "stars": 18766,
+                    "stars": 18774,
                     "pushed_at": "2026-12-13T05:58:52Z",
                     "archived": false,
-                    "etag": "c002cd229781a497b37b00a82b106f8e68ff28e6cfaea12889d302060d2d6765",
+                    "etag": "354703fb44639d3003db20055b3c932f83a32bf499a39a570a25352113e8a611",
                     "error": null
                 }
             ]
@@ -261,7 +261,7 @@
                     "stars": 3427,
                     "pushed_at": "2026-12-18T10:54:09Z",
                     "archived": false,
-                    "etag": "79098e8e6ea3c86611d97492984b1bc3decd01c557e09e39c1df565b15e53ec8",
+                    "etag": "d7d0b625329502363c07bf2430d9b40e87c7c1efcbfd3ecdf25c136818b6c7f0",
                     "error": null
                 },
                 {
@@ -269,10 +269,10 @@
                     "description": "Private cloud office with collaboration features. CE version distributed as [Docker image](https://helpcenter.onlyoffice.com/docs/installation/docs-community-install-docker.aspx).",
                     "github": "https://github.com/ONLYOFFICE/DesktopEditors",
                     "site": "https://www.onlyoffice.com",
-                    "stars": 6091,
+                    "stars": 6092,
                     "pushed_at": "2026-11-13T11:50:06Z",
                     "archived": false,
-                    "etag": "a864a674bf333e53ac5baeb03fc6281bce7da793793f4f16fe3edfab4b2e1a07",
+                    "etag": "e9531db08dcf5e98a1cdc599ffdb9b154b9b12af2a60b47eeccf196295cc6423",
                     "error": null
                 },
                 {
@@ -292,9 +292,9 @@
                     "github": "https://github.com/baserow/baserow",
                     "site": "https://baserow.io",
                     "stars": 6626,
-                    "pushed_at": "2026-12-29T14:32:13Z",
+                    "pushed_at": "2026-12-30T14:15:04Z",
                     "archived": false,
-                    "etag": "4a445a6741ea35eeb9fdb6f302ae66ed32f7ecdd9f1e6da861451843a93d5e29",
+                    "etag": "a4c7ae1d6946578e8047a8c3858e8fd264b43a6e4bfdc5347fa3a102ea94fa7f",
                     "error": null
                 },
                 {
@@ -302,10 +302,10 @@
                     "description": "Airtable alternative could be based on top of MySQL, PostgreSQL, SQL Server, SQLite & MariaDB with solid GUI",
                     "github": "https://github.com/nocodb/nocodb",
                     "site": "https://nocodb.com",
-                    "stars": 65866,
-                    "pushed_at": "2026-12-29T13:15:34Z",
+                    "stars": 65865,
+                    "pushed_at": "2026-12-30T08:34:26Z",
                     "archived": false,
-                    "etag": "36f134db0145d168632ca6949a8be62ede32676a85f2db62034dc9acb2824b49",
+                    "etag": "95dc64c5c5c3818e14f36f0d90066fd05a16a9406ad47072c5d1847d79de4bd9",
                     "error": null
                 }
             ]
@@ -319,10 +319,10 @@
                     "description": "Media system that puts you in control of managing and streaming your media.",
                     "github": "https://github.com/jellyfin/jellyfin",
                     "site": "https://jellyfin.org",
-                    "stars": 61070,
-                    "pushed_at": "2026-12-27T16:29:23Z",
+                    "stars": 61126,
+                    "pushed_at": "2026-12-30T02:29:12Z",
                     "archived": false,
-                    "etag": "405cbc186948a7f1939b3a7041cc7e5ed0b9087f29e30997bffff90183229167",
+                    "etag": "6ee923e4b0558881cd244c255addc2ea98d71330cffe34945ebba9790a147d07",
                     "error": null
                 }
             ]
@@ -336,10 +336,10 @@
                     "description": "Realtime collaborative markdown notes.",
                     "github": "https://github.com/hackmdio/codimd",
                     "site": "https://hackmd.io/c/codimd-documentation",
-                    "stars": 10165,
+                    "stars": 10166,
                     "pushed_at": "2025-10-02T02:51:07Z",
                     "archived": false,
-                    "etag": "10d7726b4f20fd9a7e302014dc7cf10f90b47e6a05f60ac3820575efbcc164e8",
+                    "etag": "268700ee1455522f600aaa2df19c38a171f735152f3a051b55d44f0ce4da2e21",
                     "error": null
                 },
                 {
@@ -369,10 +369,10 @@
                     "description": "Your own Evernote.",
                     "github": "https://github.com/leanote/leanote",
                     "site": "http://leanote.com",
-                    "stars": 11657,
+                    "stars": 11658,
                     "pushed_at": "2023-11-27T06:36:09Z",
                     "archived": false,
-                    "etag": "936d7ef83648fe4826d327433530bd1a2a95ce9fa00c744879087d4434253b9b",
+                    "etag": "ea290fe7b6f81f5f7bcdd17f6645270ac374209d11dd8ab9bd31137f74653219",
                     "error": null
                 },
                 {
@@ -391,10 +391,10 @@
                     "description": "Memo hub with knowledge management and socialization.",
                     "github": "https://github.com/usememos/memos",
                     "site": "https://usememos.com",
-                    "stars": 65356,
-                    "pushed_at": "2026-12-29T11:28:56Z",
+                    "stars": 65383,
+                    "pushed_at": "2026-12-30T01:51:16Z",
                     "archived": false,
-                    "etag": "b12613a1cfb57a115d758afe43bf4374b0e7c01085ec4a6ff2502d9cb77d9cfc",
+                    "etag": "f08fdd1bc21785d77462dfc8f9fc1fe9fa81033c13fbbb6e06fc74adb811b647",
                     "error": null
                 }
             ]
@@ -442,9 +442,9 @@
                     "github": "https://github.com/nextcloud/bookmarks",
                     "site": "https://apps.nextcloud.com/apps/bookmarks",
                     "stars": 1233,
-                    "pushed_at": "2026-12-29T10:05:53Z",
+                    "pushed_at": "2026-12-30T00:25:41Z",
                     "archived": false,
-                    "etag": "83552e6e68e7f0ab8617fecd5d376225fe00617ac93912c86a325f03b2fe360f",
+                    "etag": "9164c210a219fa2d8841ff161ce5870971b6140e65ef58504ac51c4e162823f5",
                     "error": null
                 },
                 {
@@ -452,10 +452,10 @@
                     "description": "Bookmark archive with tags, lists and sharing features.",
                     "github": "https://github.com/Kovah/LinkAce",
                     "site": "https://www.linkace.org",
-                    "stars": 3361,
+                    "stars": 3360,
                     "pushed_at": "2026-12-28T08:34:17Z",
                     "archived": false,
-                    "etag": "28f6e70184e2cd5955889efe918e1dce3daa24d00872c3d6c3851156769d1139",
+                    "etag": "75f2117b48f2f931e4a8daef04dce7b69a96bd681cbe75e107a0909d09c197fe",
                     "error": null
                 },
                 {
@@ -463,10 +463,10 @@
                     "description": "Simple bookmarks with tags and neat UI.",
                     "github": "https://github.com/sissbruecker/linkding",
                     "site": "https://linkding.link/",
-                    "stars": 11570,
+                    "stars": 11569,
                     "pushed_at": "2026-12-23T02:10:20Z",
                     "archived": false,
-                    "etag": "1971d67e47f1a30b0e01b9359c250cf5e50101b43a85fec9422be1eee1d699d1",
+                    "etag": "570d3db78bbd0fb7bdbfbaba9ca51f0f906eae5c1d8cae9ac1fcb602353253ec",
                     "error": null
                 },
                 {
@@ -496,10 +496,10 @@
                     "description": "Bookmark-everything app with AI-based tagging and full text search.",
                     "github": "https://github.com/hoarder-app/hoarder",
                     "site": "https://karakeep.com",
-                    "stars": 31587,
-                    "pushed_at": "2026-12-29T13:26:55Z",
+                    "stars": 31614,
+                    "pushed_at": "2026-12-30T14:10:28Z",
                     "archived": false,
-                    "etag": "c1e44caa44436ebf4d6df6a86b9e1ea111880cd33169993c0f222a993eefd8e4",
+                    "etag": "536c74cbac30c2633c43da01c78d9e782f3e0188e7268204420d6a616a009c86",
                     "error": null
                 },
                 {
@@ -533,10 +533,10 @@
                     "description": "Modern URL shortener with support for custom domains.",
                     "github": "https://github.com/thedevs-network/kutt",
                     "site": "https://kutt.to",
-                    "stars": 11263,
+                    "stars": 11265,
                     "pushed_at": "2026-12-28T16:26:26Z",
                     "archived": false,
-                    "etag": "b5432096844e2d09ce0c2ffdfb7a59bb993caebb05d66503432a721556abcae9",
+                    "etag": "f62d17c8abad9d85be9106a72a57587c2f03f1cb3dc497db4f65131313b0c6f7",
                     "error": null
                 },
                 {
@@ -555,10 +555,10 @@
                     "description": "URL shortener with neat UI, API and analytics.",
                     "github": "https://github.com/shlinkio/shlink",
                     "site": "https://shlink.io",
-                    "stars": 5505,
+                    "stars": 5507,
                     "pushed_at": "2026-12-20T11:20:37Z",
                     "archived": false,
-                    "etag": "fac5db45f36a39af825bb6bb37746616712caf70df795f0dbba4047714ef59f2",
+                    "etag": "a5b1cede966f814bb5f21341510cb8e141c0546e9f173eed9467b7b48c458f80",
                     "error": null
                 }
             ]
@@ -572,10 +572,10 @@
                     "description": "Small CalDAV and CardDAV server made with Python. Simple file storage and plugins",
                     "github": "https://github.com/Kozea/Radicale",
                     "site": "https://radicale.org",
-                    "stars": 5349,
-                    "pushed_at": "2026-12-29T06:50:29Z",
+                    "stars": 5355,
+                    "pushed_at": "2026-12-30T08:32:01Z",
                     "archived": false,
-                    "etag": "1b5442cf20dede779ba97ab7aa08a328d7d2a18fcf522e99fc1156aea183e299",
+                    "etag": "b8f089f1c276e6fedbf38d1369de8917c853dd5d7267220241de47451eb7854b",
                     "error": null
                 },
                 {
@@ -597,7 +597,7 @@
                     "stars": 508,
                     "pushed_at": "2020-02-12T17:54:53Z",
                     "archived": false,
-                    "etag": "b2613533607a793ddffc08636236df4c6386e401f6f5277a68985f9ca8046277",
+                    "etag": "ab9d33f32d0c1fa78eb556ea68bae59532731191d52150e11621508133d51906",
                     "error": null
                 }
             ]
@@ -611,10 +611,10 @@
                     "description": "Personal cloud which runs on your own server.",
                     "github": "https://github.com/owncloud/core",
                     "site": "https://owncloud.com",
-                    "stars": 8860,
-                    "pushed_at": "2026-12-29T04:30:33Z",
+                    "stars": 8859,
+                    "pushed_at": "2026-12-30T06:38:02Z",
                     "archived": false,
-                    "etag": "aaed825656812fb2bafd321e0f7e457147b06ca56816d9d60f7baa3fb8e469f5",
+                    "etag": "4dde03084b3d7963540d725f8745b09030d370eb67fa04038403bfffd48e70fc",
                     "error": null
                 },
                 {
@@ -622,10 +622,10 @@
                     "description": "Enhanced OwnCloud fork with tons of [additional services](https://apps.nextcloud.com/) like calendars, mail, contacts, video calls, etc .",
                     "github": "https://github.com/nextcloud/server",
                     "site": "https://nextcloud.com",
-                    "stars": 38112,
-                    "pushed_at": "2026-12-29T14:22:18Z",
+                    "stars": 38111,
+                    "pushed_at": "2026-12-30T14:25:51Z",
                     "archived": false,
-                    "etag": "477d41dfff618b05841c9d9b61bf868a782e2d9acd4fc49699871ba87af9035b",
+                    "etag": "bb13d6ee49ad40fe546efa906d9c46b0e61d1a37b019f0d50339cea4d55d6c75",
                     "error": null
                 },
                 {
@@ -633,10 +633,10 @@
                     "description": "Continuous file synchronization program.",
                     "github": "https://github.com/syncthing/syncthing",
                     "site": "https://syncthing.net/",
-                    "stars": 92308,
+                    "stars": 92327,
                     "pushed_at": "2026-12-29T13:01:20Z",
                     "archived": false,
-                    "etag": "5c123bf2173126b5a1766aa222b3104faaacf335643ee800430a95887e764eee",
+                    "etag": "2f46137fed07caf03e34dc98b5b1fd778bd6e2592df7fcc25f1bc9e05169d042",
                     "error": null
                 },
                 {
@@ -644,10 +644,10 @@
                     "description": "Object storage server compatible with Amazon S3 APIs.",
                     "github": "https://github.com/minio/minio",
                     "site": "https://github.com/minio/minio",
-                    "stars": 61298,
+                    "stars": 61292,
                     "pushed_at": "2026-04-24T17:54:39Z",
                     "archived": false,
-                    "etag": "7870e3b7aabe2649fa330902cc538123a79163ee9b3f2b225a6474cacbf8c2d0",
+                    "etag": "1af422247418763c8c7de366070638033194b6d4b1faf6320452c973be8f7eed",
                     "error": null
                 },
                 {
@@ -666,10 +666,10 @@
                     "description": "Easily turn popular backends like SFTP, S3, GitHub etc into web-based file manager",
                     "github": "https://github.com/mickael-kerjean/filestash",
                     "site": "https://www.filestash.app/",
-                    "stars": 15000,
+                    "stars": 15003,
                     "pushed_at": "2026-12-29T11:03:20Z",
                     "archived": false,
-                    "etag": "353fda96aa0ea4f8388b82c10da2b997c013c2024a536227944e7a5c27c1140d",
+                    "etag": "26398dbd1584b5aaf96d70232afcc3bd38ad93d94ec01d8880647cc9f03270b1",
                     "error": null
                 }
             ]
@@ -683,10 +683,10 @@
                     "description": "Validating, recursive, caching DNS resolver. Fast and lean and incorporates modern features based on open standards.",
                     "github": "https://github.com/NLnetLabs/unbound",
                     "site": "https://nlnetlabs.nl/unbound",
-                    "stars": 5207,
-                    "pushed_at": "2026-12-29T10:55:11Z",
+                    "stars": 5208,
+                    "pushed_at": "2026-12-29T14:49:33Z",
                     "archived": false,
-                    "etag": "f7aa6c9e8bd871a7189dd0033df920c12f99622daa5f98abee2af0ad800cd7ab",
+                    "etag": "66d0b9b7a6dbbe1d5b937c57026d9388e40af187c5e7e4856986f1630dae3e1a",
                     "error": null
                 }
             ]
@@ -700,10 +700,10 @@
                     "description": "Network-wide ad blocking software you can deploy to local Raspberry Pi or [always-free instance of Google Cloud](https://github.com/n3m351d4/Pi-Hole-PiVPN-on-Google-Compute-Engine-Free-Tier-with-Full-Tunnel-and-Split-Tunnel-OpenVPN-Configs). Yes, you've got the irony right.",
                     "github": "https://github.com/pi-hole/pi-hole",
                     "site": "https://pi-hole.net",
-                    "stars": 63160,
-                    "pushed_at": "2026-12-28T20:52:23Z",
+                    "stars": 63175,
+                    "pushed_at": "2026-12-30T02:10:54Z",
                     "archived": false,
-                    "etag": "d5d6478892899d70752adbed0e7b585f11a8ca0b69ff4c43b75e575c65c2e936",
+                    "etag": "fd3993479e2d758ba69a05260b13384c6cf7542bb534bb805db6aa8fe8c475ff",
                     "error": null
                 },
                 {
@@ -711,10 +711,10 @@
                     "description": "Network-wide DNS resolver with encryption for blocking ads & tracking.",
                     "github": "https://github.com/AdguardTeam/AdGuardHome",
                     "site": "https://adguard.com/adguard-home/overview.html",
-                    "stars": 39640,
-                    "pushed_at": "2026-12-29T12:24:23Z",
+                    "stars": 39665,
+                    "pushed_at": "2026-12-30T11:07:03Z",
                     "archived": false,
-                    "etag": "b1005bd5e2cf021e3d94e2bb0a07a0853026ed4ea5e4225b757324f3439e7a64",
+                    "etag": "b9014ee395e4c4ab84f1b893e9f04ba280c088ea9dbea65d99ba0093867c095a",
                     "error": null
                 }
             ]
@@ -728,10 +728,10 @@
                     "description": "Dockerized, secured mail suite which is easy to install and maintain.",
                     "github": "https://github.com/Mailu/Mailu",
                     "site": "https://mailu.io",
-                    "stars": 7710,
-                    "pushed_at": "2026-12-29T02:43:43Z",
+                    "stars": 7713,
+                    "pushed_at": "2026-12-30T01:04:21Z",
                     "archived": false,
-                    "etag": "b25c756b59fba39ea820a3dd6609f92f93d4d52e0dc470a2304068a978510def",
+                    "etag": "dad164e226d13dc92dcf214b34c7239c68e93fc3e0a523b6338d0e9271984ead",
                     "error": null
                 },
                 {
@@ -739,10 +739,10 @@
                     "description": "Dockerized mail server suite based on Postfix, Dovecot, Nginx, PHP, MariaDB, Rspamd and more.",
                     "github": "https://github.com/mailcow/mailcow-dockerized",
                     "site": "https://mailcow.email",
-                    "stars": 14001,
+                    "stars": 14010,
                     "pushed_at": "2026-12-29T08:26:57Z",
                     "archived": false,
-                    "etag": "d326b72b88612b9974ae4ce21b3bd2476e6db4a1d913b829e067a25b515ee708",
+                    "etag": "96de1ff7d8ba8d75ccac2c9678f490be9a8ecb5fd51c43ab1fffe157c7fb6cd1",
                     "error": null
                 },
                 {
@@ -751,9 +751,9 @@
                     "github": "https://github.com/iredmail/iRedMail",
                     "site": "https://www.iredmail.org/",
                     "stars": 1867,
-                    "pushed_at": "2026-12-16T15:51:52Z",
+                    "pushed_at": "2026-12-30T10:26:50Z",
                     "archived": false,
-                    "etag": "32bbbb346b4c2b94b52121d0567e6592f208a05889d4184c33d2af196041e088",
+                    "etag": "a7c0d42bb28420e2c8310840f7aa19f4e9bebec73364dd8216404ea811f4bbaa",
                     "error": null
                 },
                 {
@@ -761,10 +761,10 @@
                     "description": "Another mail server suite based on Postfix, Dovecot, Z-Push, Roundcube, Nextcloud, Apache SpamAssassin, Postgrey, Nginx.",
                     "github": "https://github.com/mail-in-a-box/mailinabox",
                     "site": "https://mailinabox.email/",
-                    "stars": 15496,
+                    "stars": 15497,
                     "pushed_at": "2026-12-25T15:05:26Z",
                     "archived": false,
-                    "etag": "015b16737d4d4e73821f78a7fd6605cddd3389f13166dae23e3d6a7f8d567e1a",
+                    "etag": "6466a2c870db09cac356af58825425f5d134ac8946a836a1c84e23f4979cd136",
                     "error": null
                 },
                 {
@@ -772,10 +772,10 @@
                     "description": "Browser-based IMAP client with an application-like user interface.",
                     "github": "https://github.com/roundcube/roundcubemail",
                     "site": "https://roundcube.net",
-                    "stars": 7353,
-                    "pushed_at": "2026-12-27T10:37:55Z",
+                    "stars": 7356,
+                    "pushed_at": "2026-12-29T17:32:11Z",
                     "archived": false,
-                    "etag": "2d9a631762f161a180a380d160d94ed8f244d5b8b12b7ac7d8f81d6d734d40ff",
+                    "etag": "e47f41a41768bc01caded473259c1d3285dbd8ba481d2b78f3b0de0aca640fa2",
                     "error": null
                 },
                 {
@@ -783,10 +783,10 @@
                     "description": "A fully featured mail server with web UI.",
                     "github": "https://github.com/postalhq/postal",
                     "site": "https://postalserver.io",
-                    "stars": 17049,
+                    "stars": 17050,
                     "pushed_at": "2026-12-18T19:04:00Z",
                     "archived": false,
-                    "etag": "d6278a3d23e6013482130f44d9aa57ed494e8561c8b395284bc507202189ab31",
+                    "etag": "877638ba39c7e2d90fa0e68646e32b3bd819d9f83feaf291168c83a35728e52e",
                     "error": null
                 },
                 {
@@ -794,10 +794,10 @@
                     "description": "A composable all-in-one mail server written in Golang.",
                     "github": "https://github.com/foxcpp/maddy",
                     "site": "https://maddy.email",
-                    "stars": 6152,
-                    "pushed_at": "2026-12-29T12:05:27Z",
+                    "stars": 6153,
+                    "pushed_at": "2026-12-30T13:20:46Z",
                     "archived": false,
-                    "etag": "2c3658a9081f9b43b2dfbd04b378b9ad7a5e283ff804eb1c6ddd1085a93fe8ca",
+                    "etag": "092b596b054411ec0cabdf3a4b922cc00a71f8edc188af7456a7e0717cfdaec0",
                     "error": null
                 }
             ]
@@ -820,10 +820,10 @@
                     "description": "Team chat which combined the immediacy of real-time chat with an email threading model.",
                     "github": "https://github.com/zulip/zulip",
                     "site": "https://zulip.com",
-                    "stars": 26585,
-                    "pushed_at": "2026-12-29T11:31:19Z",
+                    "stars": 26580,
+                    "pushed_at": "2026-12-30T09:55:14Z",
                     "archived": false,
-                    "etag": "85db502a992c36db4c66fb0c58a7a71dc634266e8e49fec4bcb904796ffd7605",
+                    "etag": "2354454a7344325e795b707eed4a31bfba5c20b328fc8a70a7fe09534a2e8434",
                     "error": null
                 },
                 {
@@ -831,10 +831,10 @@
                     "description": "WebChat platform.",
                     "github": "https://github.com/RocketChat/Rocket.Chat",
                     "site": "https://rocketchat.com",
-                    "stars": 46930,
-                    "pushed_at": "2026-12-29T14:32:42Z",
+                    "stars": 46926,
+                    "pushed_at": "2026-12-30T14:17:15Z",
                     "archived": false,
-                    "etag": "aef1cc5d08d7df0a242a41c2396c345df67ac95b669d65ed97405d43b418f381",
+                    "etag": "4c72bd8f869563db33ba9a9d4b96f66bebbc0ff0e68695facb74fb0a3728723e",
                     "error": null
                 },
                 {
@@ -842,10 +842,10 @@
                     "description": "Private cloud, Slack-alternative.",
                     "github": "https://github.com/mattermost/mattermost-server",
                     "site": "https://mattermost.com",
-                    "stars": 39987,
-                    "pushed_at": "2026-12-29T14:23:34Z",
+                    "stars": 39988,
+                    "pushed_at": "2026-12-30T13:42:04Z",
                     "archived": false,
-                    "etag": "d4f8cc9e5df1556c961d005ba60af7bcfee82220318ccf206a5bedc42f923a65",
+                    "etag": "d5ee53d6ff8a6765b3a3805a16446f28605b269c72b7700ed8c54995f5007e3f",
                     "error": null
                 },
                 {
@@ -853,10 +853,10 @@
                     "description": "Low-latency, high quality **voice chat** for gaming.",
                     "github": "https://github.com/mumble-voip/mumble",
                     "site": "https://www.mumble.info",
-                    "stars": 8501,
-                    "pushed_at": "2026-12-29T02:54:05Z",
+                    "stars": 8504,
+                    "pushed_at": "2026-12-30T06:55:45Z",
                     "archived": false,
-                    "etag": "565b3ab254d3ee34ba0db20bb1a057127dc14965376fe8b24847f92f01ede96a",
+                    "etag": "adeca7d32edea76190a1f68c7f66b3d3819ec74788e6194e2d28721249ab23d0",
                     "error": null
                 },
                 {
@@ -879,10 +879,10 @@
                     "description": "Multi-platform open-source video conferencing.",
                     "github": "https://github.com/jitsi/jitsi-meet",
                     "site": "https://jitsi.org/meet",
-                    "stars": 30527,
-                    "pushed_at": "2026-12-28T15:53:30Z",
+                    "stars": 30518,
+                    "pushed_at": "2026-12-30T04:32:07Z",
                     "archived": false,
-                    "etag": "6feb2b14af6d0c134a9e0ce1b1381190e063a4d7e005d75c8688abee420e74de",
+                    "etag": "d10038ba782f54cbd565598a81b5ad8a4313d81f6f9cef9175d4e0a24feb68b9",
                     "error": null
                 },
                 {
@@ -891,9 +891,9 @@
                     "github": "https://github.com/nextcloud/spreed/",
                     "site": "https://nextcloud.com/talk",
                     "stars": 2249,
-                    "pushed_at": "2026-12-29T13:59:21Z",
+                    "pushed_at": "2026-12-30T12:36:18Z",
                     "archived": false,
-                    "etag": "16f191ea11481ecbc70253adf84fd3d83ddde1ee97f41708991d73f044f0a4e6",
+                    "etag": "218d780887886e60b8c9fca53026d20a15f37c4981db88678f36bc5244e49dc9",
                     "error": null
                 }
             ]
@@ -907,10 +907,10 @@
                     "description": "Static websites and blogs.",
                     "github": "https://github.com/jekyll/jekyll",
                     "site": "https://jekyllrb.com",
-                    "stars": 51851,
+                    "stars": 51848,
                     "pushed_at": "2026-10-13T18:44:40Z",
                     "archived": false,
-                    "etag": "c8cfa209b45a7c08db25fbcfda399bb5cdda468130e0ba1aa13033612cf507d3",
+                    "etag": "ee1de9eb6a3d2f5ae8e6d85ea680e1cd64297e848fb1ac34e79b3b10bc6d0801",
                     "error": null
                 },
                 {
@@ -918,10 +918,10 @@
                     "description": "Static site generators with amazing speed.",
                     "github": "https://github.com/gohugoio/hugo",
                     "site": "https://gohugo.io",
-                    "stars": 91107,
-                    "pushed_at": "2026-12-29T11:07:24Z",
+                    "stars": 91104,
+                    "pushed_at": "2026-12-30T10:59:16Z",
                     "archived": false,
-                    "etag": "369aa5187a48e6f6a2ab157ca6e5b1d48939abc6b4b669ddca5f3d43ac1de3b0",
+                    "etag": "c1416641c09d113e216d190d04f2ab58253d7145383b8c124983eac133017503",
                     "error": null
                 },
                 {
@@ -929,10 +929,10 @@
                     "description": "Headless Node.js CMS for professional publishing.",
                     "github": "https://github.com/TryGhost/Ghost",
                     "site": "https://ghost.org",
-                    "stars": 56109,
-                    "pushed_at": "2026-12-29T09:38:55Z",
+                    "stars": 56112,
+                    "pushed_at": "2026-12-30T06:04:17Z",
                     "archived": false,
-                    "etag": "35e0226c9b18fe0f38b4ae9728957b93d897e9b7e6de5953888f549c513c1095",
+                    "etag": "2e31bc6fa56937ffebfa4a7343bf143291a6063f28a62f53dcb94197508be157",
                     "error": null
                 },
                 {
@@ -941,9 +941,9 @@
                     "github": "https://github.com/gatsbyjs/gatsby",
                     "site": "https://www.gatsbyjs.com",
                     "stars": 55887,
-                    "pushed_at": "2026-12-29T04:06:52Z",
+                    "pushed_at": "2026-12-30T13:33:35Z",
                     "archived": false,
-                    "etag": "f03a5367024dee2d66dd36c1661d3d064432172e6eee6d0731fab66af05e4eb9",
+                    "etag": "6b93e1f21cfc7c4d487dea0c826fd91af1f4e6ea416c214026021436da91c7c1",
                     "error": null
                 },
                 {
@@ -951,10 +951,10 @@
                     "description": "A simpler site generator. Transforms a directory of templates (of varying types) into HTML.",
                     "github": "https://github.com/11ty/eleventy",
                     "site": "https://build.awesome.me/",
-                    "stars": 20109,
-                    "pushed_at": "2026-12-25T11:54:14Z",
+                    "stars": 20110,
+                    "pushed_at": "2026-12-30T09:27:30Z",
                     "archived": false,
-                    "etag": "c8cd90d78f0db3f8e82270925f66298e058e71fe5d2816713cac3dda1c4c8234",
+                    "etag": "055cd8d5dda08690a5edc0275b9fd590833a3ea6e684572eaaff0290729f3f4b",
                     "error": null
                 }
             ]
@@ -969,9 +969,9 @@
                     "github": "https://github.com/posativ/isso",
                     "site": "https://isso-comments.de",
                     "stars": 5315,
-                    "pushed_at": "2026-12-08T23:54:13Z",
+                    "pushed_at": "2026-12-30T12:26:57Z",
                     "archived": false,
-                    "etag": "d5e733397833122526de18ed338444326774cb17b61890a88d59e7e7afb1e780",
+                    "etag": "18b11da1c802f2256fb70bf27992bea795b6c0888036b4f9889f2c8b8d83a303",
                     "error": null
                 },
                 {
@@ -980,9 +980,9 @@
                     "github": "https://github.com/umputun/remark42",
                     "site": "https://remark42.com",
                     "stars": 5672,
-                    "pushed_at": "2026-12-29T14:07:28Z",
+                    "pushed_at": "2026-12-30T12:21:57Z",
                     "archived": false,
-                    "etag": "ed65fa061e1983d544a760e36bce9bb7dd2459e0a227d8a621938b46d38744e8",
+                    "etag": "c2d74ae29b79628520433d486ba4df8efb759cf850364f0b9b3dcd18fd287998",
                     "error": null
                 },
                 {
@@ -990,10 +990,10 @@
                     "description": "Commenting server for static sites which stores all user generated content into your own repository.",
                     "github": "https://github.com/eduardoboucas/staticman",
                     "site": "https://staticman.net",
-                    "stars": 2449,
+                    "stars": 2448,
                     "pushed_at": "2024-04-24T16:29:25Z",
                     "archived": false,
-                    "etag": "e1a592e946d0c339e81bc7b89e474f5af4a8db07092d2143f7ba15edaeff8970",
+                    "etag": "11603d5565371e2ebaec4336841f43d551ea9da88bc6b4191eb316d48f79cf6b",
                     "error": null
                 }
             ]
@@ -1010,7 +1010,7 @@
                     "stars": 4740,
                     "pushed_at": "2026-12-28T14:28:50Z",
                     "archived": false,
-                    "etag": "8dbe42d9969a0e458f63bdfd579b42d29ff89c069199023685056780944f593d",
+                    "etag": "8b86d41bd5a52bc1c3aa4d9ae4afa5d555da03390f5769fa663e75158f304613",
                     "error": null
                 },
                 {
@@ -1018,10 +1018,10 @@
                     "description": "Open analytics platform.",
                     "github": "https://github.com/matomo-org/matomo",
                     "site": "https://matomo.org/",
-                    "stars": 22139,
-                    "pushed_at": "2026-12-29T10:08:15Z",
+                    "stars": 22144,
+                    "pushed_at": "2026-12-30T14:05:08Z",
                     "archived": false,
-                    "etag": "27308c3bcf5fc645fba85dad28ed0218d2c88912bc6f0ad7af50b35778c4981a",
+                    "etag": "3f5394fe54b614a73dc9aff14c0e96b589fcca23b8fbcafecd3ec4b42c64c9de",
                     "error": null
                 },
                 {
@@ -1030,9 +1030,9 @@
                     "github": "https://github.com/allinurl/goaccess",
                     "site": "https://goaccess.io",
                     "stars": 21248,
-                    "pushed_at": "2026-12-28T19:37:38Z",
+                    "pushed_at": "2026-12-29T15:03:29Z",
                     "archived": false,
-                    "etag": "106a78cfc0b662178a33432a6e981c4f7fe4167cfc03c8966555bdf068a1c4b5",
+                    "etag": "8492c0ea6379cbf14f9c6a4fe3a01fe271df097f7d96d4621a4c34d9b9041896",
                     "error": null
                 },
                 {
@@ -1040,10 +1040,10 @@
                     "description": "Simple, privacy-focused website analytics.",
                     "github": "https://github.com/usefathom/fathom",
                     "site": "https://usefathom.com/",
-                    "stars": 8038,
+                    "stars": 8037,
                     "pushed_at": "2026-03-18T09:11:04Z",
                     "archived": false,
-                    "etag": "689e083f59c28689e6503402a934b6f0ad4bb88a6823369e5248215ef18cd6cb",
+                    "etag": "917bfbea356d21b1e220d25026f8ec20b633a435ccba28d628cecb2b2db593d1",
                     "error": null
                 },
                 {
@@ -1062,10 +1062,10 @@
                     "description": "Easy analytics without tracking.",
                     "github": "https://github.com/arp242/goatcounter",
                     "site": "https://www.goatcounter.com",
-                    "stars": 6292,
+                    "stars": 6296,
                     "pushed_at": "2026-09-27T23:28:58Z",
                     "archived": false,
-                    "etag": "30753f08037f90279fd8a6acaada7616318748aea66dd6ad995aa3bacb36ae4e",
+                    "etag": "7ed75b4ed0db8000446aa368479102624d9d574c3c2dd81bcfe9cf13b3c484e3",
                     "error": null
                 }
             ]
@@ -1082,7 +1082,7 @@
                     "stars": 11537,
                     "pushed_at": "2026-08-14T14:12:30Z",
                     "archived": false,
-                    "etag": "1eadec3f6296f9097cb01bdb933d51ce316b54626e58f80fee43c961cd4b1cb7",
+                    "etag": "edde6ee7a2345facff7471d6f87cf8a3188c7bc7bddf3ab9fc3b5e68708348b0",
                     "error": null
                 },
                 {
@@ -1090,10 +1090,10 @@
                     "description": "Metasearch engine which aggregates results from various search services and databases. Users are neither tracked nor profiled.",
                     "github": "https://github.com/searxng/searxng",
                     "site": "https://docs.searxng.org",
-                    "stars": 40952,
-                    "pushed_at": "2026-12-29T09:09:49Z",
+                    "stars": 40976,
+                    "pushed_at": "2026-12-29T19:03:28Z",
                     "archived": false,
-                    "etag": "fdc4d88643f43d3bed316213981ee0ea46ad940cb1aacce8dc9e2d4094f91853",
+                    "etag": "42232d635d4ac8d574ca6d7d1912338d59f1e755070ddd9056f2f9bf229fa1d4",
                     "error": null
                 }
             ]
@@ -1107,10 +1107,10 @@
                     "description": "Deduplicating archiver with compression and authenticated encryption.",
                     "github": "https://github.com/borgbackup/borg",
                     "site": "https://www.borgbackup.org/",
-                    "stars": 14180,
+                    "stars": 14187,
                     "pushed_at": "2026-12-29T05:43:38Z",
                     "archived": false,
-                    "etag": "b9dfdcb85d4989d3bf95089f92b11a5c2a3e43253977cea0c727891fae2c346f",
+                    "etag": "6d76114758032c0291a63eeb374ef512351259711d8055018858443ddd574dd4",
                     "error": null
                 },
                 {
@@ -1118,10 +1118,10 @@
                     "description": "Backup solution based on RSync/RSnapshot.",
                     "github": "https://github.com/elkarbackup/elkarbackup",
                     "site": "https://www.elkarbackup.org",
-                    "stars": 420,
+                    "stars": 419,
                     "pushed_at": "2026-12-14T11:34:19Z",
                     "archived": false,
-                    "etag": "1341c555e18dd2c767882e3da3ea5c6ee2c7d094f702149a2882cba3baa7e7fc",
+                    "etag": "b65c7fc8174121c93bb7c5641f01398534cf33898993cab15248a4cba98c6e30",
                     "error": null
                 },
                 {
@@ -1129,10 +1129,10 @@
                     "description": "Encrypted, deduplicated & simple backups with an easy-to-use CLI.",
                     "github": "https://github.com/restic/restic/",
                     "site": "https://restic.net",
-                    "stars": 38334,
-                    "pushed_at": "2026-12-27T09:22:03Z",
+                    "stars": 38384,
+                    "pushed_at": "2026-12-30T10:30:41Z",
                     "archived": false,
-                    "etag": "5952c147baa3d6098103c60548d8b27ad5f07a9857877092b8e76a31f7ea9cf5",
+                    "etag": "975f1e689636e975df0eb0747544e7a7b2a44d91c470769014fef80de20d6101",
                     "error": null
                 }
             ]
@@ -1146,10 +1146,10 @@
                     "description": "Web archive. Preserve and organize content from websites in a variety of formats.",
                     "github": "https://github.com/pirate/ArchiveBox",
                     "site": "https://archivebox.io",
-                    "stars": 29282,
-                    "pushed_at": "2026-12-29T06:30:54Z",
+                    "stars": 29286,
+                    "pushed_at": "2026-12-30T14:17:33Z",
                     "archived": false,
-                    "etag": "b189b3176cb0b483ef3a8d9de011dce44523d18a32df459304cbb36780084bc7",
+                    "etag": "4516c917432dee0bbd5bbae00d9079a3b3364c687c2f7abd90f3cee5b70de118",
                     "error": null
                 },
                 {
@@ -1183,10 +1183,10 @@
                     "description": "Peer-to-peer file transfers with only browser.",
                     "github": "https://github.com/kern/filepizza",
                     "site": "https://file.pizza",
-                    "stars": 10328,
-                    "pushed_at": "2026-12-28T17:36:06Z",
+                    "stars": 10329,
+                    "pushed_at": "2026-12-30T13:34:46Z",
                     "archived": false,
-                    "etag": "62a91965812bdae12426ac1f5a02d7764a0ac88bae7c3c8b4b7d99a8d406578b",
+                    "etag": "cb9a894415ded42a9b9addb9398fa3a769e785e4a1070662d612925e1ebb2eea",
                     "error": null
                 },
                 {
@@ -1216,10 +1216,10 @@
                     "description": "PHP file manager that support the instant sharing tools like ShareX, uPic, etc",
                     "github": "https://github.com/SergiX44/XBackBone",
                     "site": "http://xbackbone.app/",
-                    "stars": 1175,
-                    "pushed_at": "2026-12-29T10:26:06Z",
+                    "stars": 1176,
+                    "pushed_at": "2026-12-30T12:22:05Z",
                     "archived": false,
-                    "etag": "0da5f6b6df4bf2824b5efd43748d21dfb397b7ca9d876105095d6d0d640a2eef",
+                    "etag": "91fb9735c49fdcd0befd0c0b8a622c54938a615ade2888b0d96e15858e9bc53a",
                     "error": null
                 },
                 {
@@ -1244,10 +1244,10 @@
                     "description": "Platform to create documentation/wiki content built with PHP & Laravel.",
                     "github": "https://github.com/BookStackApp/BookStack",
                     "site": "https://codeberg.org/bookstack/bookstack",
-                    "stars": 19196,
-                    "pushed_at": "2026-12-29T04:31:41Z",
+                    "stars": 19195,
+                    "pushed_at": "2026-12-30T04:33:41Z",
                     "archived": false,
-                    "etag": "4b2317d3bcd164333f931e7c0a4c2e73d9b28448f10848e7e4f5168e776a2965",
+                    "etag": "d772aa460a7fda1f2919a5400b2f9a6152b6dd3e645ea431d219c92747516df2",
                     "error": null
                 },
                 {
@@ -1255,10 +1255,10 @@
                     "description": "Collaboration and documentation platform with enormous capabilities.",
                     "github": "https://github.com/wikimedia/mediawiki",
                     "site": "https://www.mediawiki.org",
-                    "stars": 5275,
-                    "pushed_at": "2026-12-29T14:15:30Z",
+                    "stars": 5276,
+                    "pushed_at": "2026-12-30T09:58:04Z",
                     "archived": false,
-                    "etag": "c855f7ab56a46ff3d1ef229524e9beb0e4cb4254511380a8b3838a3320d18b2b",
+                    "etag": "4abbeebb56e61921588af5de3c6e24003a12c7dd595f3237559d3fb4fbc31f91",
                     "error": null
                 },
                 {
@@ -1266,10 +1266,10 @@
                     "description": "Simple wiki that doesn't require a database.",
                     "github": "https://github.com/splitbrain/dokuwiki",
                     "site": "http://www.dokuwiki.org",
-                    "stars": 4777,
+                    "stars": 4778,
                     "pushed_at": "2026-12-28T11:38:33Z",
                     "archived": false,
-                    "etag": "e14b387c925f21b543b644ccf230822b4be8ef3e6da7faa2c636e6a2cc6b106e",
+                    "etag": "7475112d096931bbd53ced82c589aec97c890925e34a836cbcbf18daac2c362e",
                     "error": null
                 },
                 {
@@ -1277,10 +1277,10 @@
                     "description": "Fastest wiki and knowledge base for growing teams with markdown support and clean UI.",
                     "github": "https://github.com/outline/outline",
                     "site": "https://www.getoutline.com",
-                    "stars": 41728,
-                    "pushed_at": "2026-12-29T04:04:50Z",
+                    "stars": 41727,
+                    "pushed_at": "2026-12-30T14:32:06Z",
                     "archived": false,
-                    "etag": "9ebcf1e4020612b8a32759c48af6a0ec5f1309230c293f091b6e3f4b9670c61b",
+                    "etag": "69191ed5128c87a3612dc167b548b5784c280d92dd28e1a3753b59d26a495311",
                     "error": null
                 },
                 {
@@ -1288,10 +1288,10 @@
                     "description": "Lightweight and extensible wiki made with Node.js.",
                     "github": "https://github.com/Requarks/wiki",
                     "site": "https://js.wiki",
-                    "stars": 29557,
-                    "pushed_at": "2026-12-28T15:59:34Z",
+                    "stars": 29564,
+                    "pushed_at": "2026-12-29T19:53:52Z",
                     "archived": false,
-                    "etag": "a66f7f5f595ab7b62a74688c221f066230cceb231a72d0d019ca43ee553c6136",
+                    "etag": "94e5aafd1b04be0152bf8444daa68b0a91e558b74ac6413c486688af06e5e44c",
                     "error": null
                 },
                 {
@@ -1316,10 +1316,10 @@
                     "description": "Easiest and safest password manager to store, share, and sync sensitive data.",
                     "github": "https://github.com/bitwarden/server",
                     "site": "https://bitwarden.com",
-                    "stars": 20938,
-                    "pushed_at": "2026-12-29T13:22:15Z",
+                    "stars": 20932,
+                    "pushed_at": "2026-12-30T14:09:05Z",
                     "archived": false,
-                    "etag": "8ea4268662a2f628eceba2b62e353f87953647b7052a1e37a86c44ce6bb18bbe",
+                    "etag": "5fecd4dce475b9daca2e274a03539c2cfb8961ee6ef456a0c74cfaab26525d9c",
                     "error": null
                 },
                 {
@@ -1327,10 +1327,10 @@
                     "description": "Stateless password manager.",
                     "github": "https://github.com/lesspass/lesspass",
                     "site": "https://www.lesspass.com",
-                    "stars": 6102,
+                    "stars": 6103,
                     "pushed_at": "2026-11-24T21:35:24Z",
                     "archived": false,
-                    "etag": "15436ab7ee04f39a418b49316a9c4e4dd1457d719934d6a0ead9e3888b866cb9",
+                    "etag": "2a45d15bb7080113cc06d089b7524df94f3f5c372876bcdf1bd73ae1f9bd08ca",
                     "error": null
                 }
             ]
@@ -1344,10 +1344,10 @@
                     "description": "Simple bookmarks manager written intended as a simple clone of Pocket.",
                     "github": "https://github.com/go-shiori/shiori",
                     "site": "https://github.com/go-shiori/shiori",
-                    "stars": 11904,
+                    "stars": 11902,
                     "pushed_at": "2026-12-21T19:50:59Z",
                     "archived": false,
-                    "etag": "db4c700d040a98da5c03ecee92e54d2e1be9fe79fd0dca33c8050414390c5af2",
+                    "etag": "34f280cb799ff86a0a1ea4d03b70d9af4483cdc357014a46b0259ac97fed29f0",
                     "error": null
                 },
                 {
@@ -1355,10 +1355,10 @@
                     "description": "Self hostable application for saving web pages.",
                     "github": "https://github.com/wallabag/wallabag",
                     "site": "https://wallabag.org",
-                    "stars": 13123,
+                    "stars": 13126,
                     "pushed_at": "2026-12-28T03:45:43Z",
                     "archived": false,
-                    "etag": "65f0336c489b352ac312064736b0903216bf4da97bb4ef3ff7f3ea609677727c",
+                    "etag": "424626cc58d9c4360cc0fda9d8d7d00e7d88b0f63bf2e17fa3150779e6b283ec",
                     "error": null
                 },
                 {
@@ -1383,10 +1383,10 @@
                     "description": "Multipurpose rss reader, live stream, mashup, aggregation web application.",
                     "github": "https://github.com/fossar/selfoss",
                     "site": "https://selfoss.aditu.de",
-                    "stars": 2483,
-                    "pushed_at": "2026-12-29T02:31:58Z",
+                    "stars": 2484,
+                    "pushed_at": "2026-12-30T05:37:40Z",
                     "archived": false,
-                    "etag": "93498091c11d96347b6eb6ae0aa84e500829e20bbd11cd928cdfe4502a5934fa",
+                    "etag": "d61c9e9519168840a8ef8e8534606002839dfdc3c3625a4f68f62a5b6a0913b4",
                     "error": null
                 },
                 {
@@ -1394,10 +1394,10 @@
                     "description": "Rss aggregator with responsive UI.",
                     "github": "https://github.com/FreshRSS/FreshRSS",
                     "site": "https://freshrss.org",
-                    "stars": 16908,
-                    "pushed_at": "2026-12-29T09:11:47Z",
+                    "stars": 16916,
+                    "pushed_at": "2026-12-30T10:35:55Z",
                     "archived": false,
-                    "etag": "60ce49bd208f2a58f1fece0701df2a4be6010ec743cd353079d18ed98ea3cb18",
+                    "etag": "02a84eecac030f514d08995f045555e7948a2fac0252b8d3e8b3c7c9fd3e519e",
                     "error": null
                 },
                 {
@@ -1405,10 +1405,10 @@
                     "description": "Web-based news feed reader and aggregator.",
                     "github": "https://github.com/tt-rss/tt-rss",
                     "site": "https://tt-rss.org/",
-                    "stars": 917,
+                    "stars": 918,
                     "pushed_at": "2026-12-28T20:45:43Z",
                     "archived": false,
-                    "etag": "6ae4141315b9503d179dcbafeb469dfe8d7dbcae8f7ca8ce57072d91b721bf93",
+                    "etag": "d63edd3ea437d38dc9f840fd7ec6f0147c1e7cb86549cd4ccf6243a8317a6e59",
                     "error": null
                 },
                 {
@@ -1416,10 +1416,10 @@
                     "description": "Minimalist and opinionated feed reader.",
                     "github": "https://github.com/miniflux/v2",
                     "site": "https://miniflux.app",
-                    "stars": 10095,
+                    "stars": 10098,
                     "pushed_at": "2026-12-28T18:22:30Z",
                     "archived": false,
-                    "etag": "c11fdadc921035295cbb4697c8cafae31eb4f5dcecf1c1e287b74638ee77c35c",
+                    "etag": "92e41fd2b33f3da585d8b28b42848de6539a9165e4b1e500344942baa79683af",
                     "error": null
                 }
             ]
@@ -1433,10 +1433,10 @@
                     "description": "Turn-key git hosting solution.",
                     "github": "https://github.com/gitlabhq/gitlabhq",
                     "site": "https://about.gitlab.com/getting-help/",
-                    "stars": 24538,
+                    "stars": 24536,
                     "pushed_at": "2026-10-23T09:09:41Z",
                     "archived": false,
-                    "etag": "a5215c9257a5eda3827ca88438dee27e39b8dd553afe6e0b84b1cb7724de67a7",
+                    "etag": "f9f184a59cd480b66662182e6e99b6e3f4f54f78b5d5bab25ee1764a76f5d01a",
                     "error": null
                 },
                 {
@@ -1444,10 +1444,10 @@
                     "description": "Git hosting on a server, with very fine-grained access control and many powerful features.",
                     "github": "https://github.com/sitaramc/gitolite",
                     "site": "https://github.com/sitaramc/gitolite/wiki",
-                    "stars": 8599,
+                    "stars": 8600,
                     "pushed_at": "2026-12-22T09:35:37Z",
                     "archived": false,
-                    "etag": "b3688d3b610f4a2452c657fefc578332c1b5b994ffbd5ac487f03b532ba29db1",
+                    "etag": "ab422a4df72b4d78eaf621aaf9bb79e8f54beb02a9793b644b14e5ec67e62274",
                     "error": null
                 },
                 {
@@ -1455,10 +1455,10 @@
                     "description": "Lightweight and powerful git server made with Go, so you can deploy it even on Raspberry Pi.",
                     "github": "https://github.com/go-gitea/gitea",
                     "site": "https://gitea.com",
-                    "stars": 59912,
-                    "pushed_at": "2026-12-29T11:16:45Z",
+                    "stars": 59927,
+                    "pushed_at": "2026-12-30T09:37:26Z",
                     "archived": false,
-                    "etag": "834cb6eab980e8e734029ba79b7ba8ae5b6e9e6135809a702e8cd31973666a6c",
+                    "etag": "1fe585d9d264b18439c9765bebf0fec1e6dd753704334ef034b2718413cca10a",
                     "error": null
                 },
                 {
@@ -1492,10 +1492,10 @@
                     "description": "Minimalist, online pastebin where the server has zero knowledge of pasted data.",
                     "github": "https://github.com/PrivateBin/PrivateBin",
                     "site": "https://privatebin.info/",
-                    "stars": 8820,
+                    "stars": 8821,
                     "pushed_at": "2026-12-26T20:49:56Z",
                     "archived": false,
-                    "etag": "fc8ae5c766c2d4ec8ee83d63ca59e656b138405eeb3de25713f7092d80dbfc93",
+                    "etag": "c5653d5e7df81f77ce95b114f5aaabeaae9ebdcdfe8e39ea755ab6fab686ca0e",
                     "error": null
                 },
                 {
@@ -1514,10 +1514,10 @@
                     "description": "Git-powered pastebin.",
                     "github": "https://github.com/thomiceli/opengist",
                     "site": "https://opengist.io",
-                    "stars": 3454,
-                    "pushed_at": "2026-12-27T14:38:54Z",
+                    "stars": 3455,
+                    "pushed_at": "2026-12-29T17:58:11Z",
                     "archived": false,
-                    "etag": "acae08561aa863d92cb2e0330198da40cd694dc8af0c89c82e8970667705d003",
+                    "etag": "084ac5ee81297db0e1f0fa7b3c5e1cb62f96361605658b3435e1c5c7d853c3b5",
                     "error": null
                 }
             ]
@@ -1531,10 +1531,10 @@
                     "description": "High performance newsletter and mailing list manager with a modern dashboard. Single binary app.",
                     "github": "https://github.com/knadh/listmonk",
                     "site": "https://listmonk.app",
-                    "stars": 24900,
-                    "pushed_at": "2026-12-29T12:59:37Z",
+                    "stars": 24908,
+                    "pushed_at": "2026-12-30T02:10:31Z",
                     "archived": false,
-                    "etag": "94037bb2b6dce71f61432d9c604e844f5cc277031bbeaf1acad4dba71d66f108",
+                    "etag": "98a6b6b8a6627cffa2cd384b0a53e34a0a28548df19494d531e2e401957a013c",
                     "error": null
                 }
             ]
@@ -1548,10 +1548,10 @@
                     "description": "Collaborative Kanban board.",
                     "github": "https://github.com/wekan/wekan",
                     "site": "https://wekan.fi",
-                    "stars": 21205,
-                    "pushed_at": "2026-12-29T14:20:42Z",
+                    "stars": 21204,
+                    "pushed_at": "2026-12-30T13:31:02Z",
                     "archived": false,
-                    "etag": "b88569f7e391bf50e29e3737e6b4fafe1b140156ba9ace9de8d4e1b38d9e4f09",
+                    "etag": "6db6f62def336840f3a05905a1570d5cbc95e1f959535e9046376ed1d4677dad",
                     "error": null
                 },
                 {
@@ -1559,10 +1559,10 @@
                     "description": "Project management software that focuses on the Kanban methodology.",
                     "github": "https://github.com/kanboard/kanboard",
                     "site": "https://kanboard.org",
-                    "stars": 10028,
-                    "pushed_at": "2026-12-29T02:27:37Z",
+                    "stars": 10030,
+                    "pushed_at": "2026-12-30T05:21:30Z",
                     "archived": false,
-                    "etag": "9c26bb66fcb5b4e50cf9f189548fd9ee3d386c1931295180aa69b2802e1e1b33",
+                    "etag": "022ce559baecfda2636da7b21e9f584d7ef29b5a3114480c0fb958f547f5077e",
                     "error": null
                 },
                 {
@@ -1570,10 +1570,10 @@
                     "description": "Project management software with a kanban board, sprints, wiki and tickets.",
                     "github": "https://github.com/taigaio/taiga-docker",
                     "site": "https://taiga.io",
-                    "stars": 2185,
+                    "stars": 2187,
                     "pushed_at": "2025-10-13T18:08:48Z",
                     "archived": false,
-                    "etag": "7a1e51f28cfabc6ef49bd91625923d713d10523a8a1fe0e0f3e3493b71103efe",
+                    "etag": "b8e1b44eec91dd621cb636f03ae5f95e212f6085e09cf6a2ec51e473bd8dc659",
                     "error": null
                 },
                 {
@@ -1581,10 +1581,10 @@
                     "description": "A collection of web apps which contains bug tracker, kanban board, wiki, chat and everything you need to build software.",
                     "github": "https://github.com/phacility/phabricator/",
                     "site": "http://phacility.com/phabricator/",
-                    "stars": 12277,
+                    "stars": 12278,
                     "pushed_at": "2026-11-20T12:26:07Z",
                     "archived": false,
-                    "etag": "5e273295c6afd9634dd66601c38f6ce6c3bc0144a2910d1867318b3404f2b905",
+                    "etag": "36a500d53f6a4044fb63ebd692f5014620869ab9f7b6f892a5c6f620396115c9",
                     "error": null
                 },
                 {
@@ -1592,10 +1592,10 @@
                     "description": "Kanban board which looks and feels exactly like Trello.",
                     "github": "https://github.com/plankanban/planka",
                     "site": "https://planka.app",
-                    "stars": 12766,
-                    "pushed_at": "2026-12-23T00:39:30Z",
+                    "stars": 12769,
+                    "pushed_at": "2026-12-29T23:49:52Z",
                     "archived": false,
-                    "etag": "d1007b04563b5c55c3eeac2897fe2f446de07e1e21ae9a5ee5abb3c98910c29c",
+                    "etag": "9eb1d20d013f1b8fca5913fc4572b6a19b547816d2622cbe0684fa365d72cd1c",
                     "error": null
                 }
             ]
@@ -1635,10 +1635,10 @@
                     "description": "Financial manager to help you keep track of expenses, income, budgets and everything in between.",
                     "github": "https://github.com/firefly-iii/firefly-iii",
                     "site": "https://firefly-iii.org/",
-                    "stars": 25611,
-                    "pushed_at": "2026-12-29T13:19:39Z",
+                    "stars": 25620,
+                    "pushed_at": "2026-12-30T13:50:26Z",
                     "archived": false,
-                    "etag": "e3f671ee0525ae9748400d087afdf2090a5e87510986335fa73db1893124dcbd",
+                    "etag": "9250357f5bf8c3d777245afd9987120da878229039d67b54fd616d9554aa326c",
                     "error": null
                 },
                 {
@@ -1646,10 +1646,10 @@
                     "description": "Plain text double-entry accounting with 3rd party UI like [Prudent](https://prudent.me/). [Entry point to plain text accounting](https://plaintextaccounting.org/)",
                     "github": "https://github.com/ledger/ledger",
                     "site": "https://www.ledger-cli.org",
-                    "stars": 6093,
+                    "stars": 6094,
                     "pushed_at": "2026-12-27T19:36:04Z",
                     "archived": false,
-                    "etag": "cc25d41b591bcad5a95413d32ea5aea8050e21ea421dcdd444b958b25b856e2b",
+                    "etag": "726c2a8862989ab8b3a606b15f31c6efcfc223d2e1eeac465362a24cbce45983",
                     "error": null
                 },
                 {
@@ -1657,10 +1657,10 @@
                     "description": "Plain text double-entry accounting with 3rd party web UI like [Fava](https://github.com/beancount/fava)",
                     "github": "https://github.com/beancount/beancount",
                     "site": "http://beancount.github.io/",
-                    "stars": 6363,
+                    "stars": 6418,
                     "pushed_at": "2026-12-25T15:28:17Z",
                     "archived": false,
-                    "etag": "46b8995e2479cb32e740769479f283bbe98dbb2c1b7329ee1966019dad55fec5",
+                    "etag": "0c0f3fe77a69e53322204cb3ffa237ae858f3fd473c5c65ee7311355866c3c68",
                     "error": null
                 },
                 {
@@ -1668,10 +1668,10 @@
                     "description": "A lightweight personal finance app with a user-friendly interface and powerful bookkeeping features.",
                     "github": "https://github.com/mayswind/ezbookkeeping",
                     "site": "https://ezbookkeeping.mayswind.net",
-                    "stars": 6339,
-                    "pushed_at": "2026-12-29T13:44:38Z",
+                    "stars": 6350,
+                    "pushed_at": "2026-12-29T16:38:10Z",
                     "archived": false,
-                    "etag": "25a44dbd8323404b59fb3645b709defee713046f5f7054ecd4762676649b154a",
+                    "etag": "80cf40e192bd4095a33b8ff310d34afd0908b1f3a4c7d5838fc40da469a1def4",
                     "error": null
                 },
                 {
@@ -1679,10 +1679,10 @@
                     "description": "A personal finance app. CE fork of Maybe Finance",
                     "github": "https://github.com/we-promise/sure",
                     "site": "https://sure.am",
-                    "stars": 19803,
-                    "pushed_at": "2026-12-29T14:10:31Z",
+                    "stars": 19820,
+                    "pushed_at": "2026-12-30T13:11:24Z",
                     "archived": false,
-                    "etag": "ec4a6a7dbf11214e7d4ad3c00588f23a2b93a7be58cec7059ffb1d50b82f1a2e",
+                    "etag": "f104d3acaf5d8ead651eacecc480bb3b67d8d600ba2d0d1c7c3f9a8e616eb4a9",
                     "error": null
                 }
             ]
@@ -1696,10 +1696,10 @@
                     "description": "Home automation hub which can be deployed on Raspberry Pi",
                     "github": "https://github.com/home-assistant/core",
                     "site": "https://www.home-assistant.io",
-                    "stars": 93438,
-                    "pushed_at": "2026-12-29T14:28:51Z",
+                    "stars": 93450,
+                    "pushed_at": "2026-12-30T14:33:11Z",
                     "archived": false,
-                    "etag": "a365c54d0d3b534d520db85d332dca017fe614a0ef6afb87c8371b3c26349b51",
+                    "etag": "d1e06ff481d3cb3d74461b58112efd58a4a9f1758606a8b963c188642fd58355",
                     "error": null
                 },
                 {
@@ -1716,10 +1716,10 @@
                     "description": "Lightweight server that emulates the iOS HomeKit API so you can work with smart home devices that do not support the HomeKit protocol.",
                     "github": "https://github.com/homebridge/homebridge",
                     "site": "https://homebridge.io",
-                    "stars": 25594,
-                    "pushed_at": "2026-12-28T14:32:14Z",
+                    "stars": 25597,
+                    "pushed_at": "2026-12-30T11:38:00Z",
                     "archived": false,
-                    "etag": "94b14f7a31b1573aefae041006d52efc673b998c10983d094c9fcab0d9d6ff3a",
+                    "etag": "06c57008a56fba130aebd83f4b48451d66ebd4b0a0f8bcfd62172394461e74be",
                     "error": null
                 }
             ]
@@ -1733,10 +1733,10 @@
                     "description": "Node-based Workflow Automation Tool with visual editor.",
                     "github": "https://github.com/n8n-io/n8n",
                     "site": "https://n8n.io",
-                    "stars": 215942,
-                    "pushed_at": "2026-12-29T14:33:03Z",
+                    "stars": 216043,
+                    "pushed_at": "2026-12-30T14:32:52Z",
                     "archived": false,
-                    "etag": "57fe591a1e8a34bed269039f25b1576927d98f1fd826a6fc4b1289db636af02d",
+                    "etag": "97e07227b23628669b7a1d4249047c1ce38ef6419f0951815220b44362c62bdd",
                     "error": null
                 },
                 {
@@ -1744,10 +1744,10 @@
                     "description": "A flexible event/agent & automation system made with Go.",
                     "github": "https://github.com/muesli/beehive",
                     "site": "https://github.com/muesli/beehive",
-                    "stars": 6476,
+                    "stars": 6477,
                     "pushed_at": "2023-02-25T01:54:22Z",
                     "archived": false,
-                    "etag": "3acfd99c6e2e6f4394be2643dbb7b0b725ec07e7f1d14c75de9e7002c3b9ee68",
+                    "etag": "d2b84040847d8eea6453a62d1e67dec9e719e6355e116fc7b1338357e246b2f8",
                     "error": null
                 },
                 {
@@ -1755,10 +1755,10 @@
                     "description": "System for building agents that perform automated tasks for you online. Written in Ruby.",
                     "github": "https://github.com/huginn/huginn",
                     "site": "https://github.com/huginn/huginn",
-                    "stars": 50945,
-                    "pushed_at": "2026-12-28T17:51:50Z",
+                    "stars": 50952,
+                    "pushed_at": "2026-12-30T14:21:50Z",
                     "archived": false,
-                    "etag": "45f189a4b986fe07e922fad379f8fefce46158e5b9afc9ec318109dd09c02fb6",
+                    "etag": "142991426b57e3e256948ff5d9da0075c9405eba6a1794984289ec0ce295e13f",
                     "error": null
                 },
                 {
@@ -1783,10 +1783,10 @@
                     "description": "A web app to manage your Two-Factor Authentication accounts and generate security codes.",
                     "github": "https://github.com/Bubka/2FAuth",
                     "site": "https://docs.2fauth.app/",
-                    "stars": 4497,
+                    "stars": 4499,
                     "pushed_at": "2026-12-22T14:00:13Z",
                     "archived": false,
-                    "etag": "08e40c93f817754e293efa6827e20cba58d28f92e32b4bbeea5359b26b617e2f",
+                    "etag": "c3b55de97d3ceb282f11245d575cce1f00a7bf41294f54ad1901f8a2baf72906",
                     "error": null
                 }
             ]
@@ -1800,10 +1800,10 @@
                     "description": "Container management tool. It allows anyone to deploy and manage containers without the need to write code.",
                     "github": "https://github.com/portainer/portainer",
                     "site": "https://www.portainer.io",
-                    "stars": 39089,
+                    "stars": 39081,
                     "pushed_at": "2026-12-23T13:01:33Z",
                     "archived": false,
-                    "etag": "29a0268c3049ca534c210f2e45c31b13baa97559644797066a5c102459ac5dfe",
+                    "etag": "9686d882d5e1140e078e8660db95e15f3428ca32c7957efb1fce2704fd32a4ff",
                     "error": null
                 },
                 {
@@ -1822,10 +1822,10 @@
                     "description": "Game server management panel. It runs game servers in isolated containers while exposing a beautiful web UI to the users.",
                     "github": "https://github.com/pterodactyl/panel",
                     "site": "https://pterodactyl.io",
-                    "stars": 9715,
+                    "stars": 9719,
                     "pushed_at": "2026-12-20T21:30:42Z",
                     "archived": false,
-                    "etag": "aae8b465b60283a8ba4d3fad2b9898a6e33ec2ca0ded4c38d7eda294e51d38a1",
+                    "etag": "61da2ff753e0fd6191ed94fae5a683ad661e21d66e36f2c627bca02baf4e5d98",
                     "error": null
                 },
                 {
@@ -1833,10 +1833,10 @@
                     "description": "Either a docker image or OS that provides you with the most beautiful web interface to manage containerized web services.",
                     "github": "https://github.com/getumbrel/umbrel",
                     "site": "https://umbrel.com",
-                    "stars": 12786,
+                    "stars": 12785,
                     "pushed_at": "2026-12-24T10:34:44Z",
                     "archived": false,
-                    "etag": "9509ff47e72942fc8a30a13c571841594c979340379ad1af11419698efcd4bf2",
+                    "etag": "c01dbda3b36e48cbf5ad1ebaae8c8ed68c1ed27c2a73e2bdaecd8f2bfb741676",
                     "error": null
                 }
             ]
